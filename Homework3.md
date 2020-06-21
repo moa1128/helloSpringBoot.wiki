@@ -7,6 +7,7 @@ Welcome to the helloSpringBoot wiki!
 **## * Get full list of products**
 
 ![All Product1](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%201.png?raw=true)
+![All Product middle](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%20%EC%A4%91%EA%B0%84%EB%B6%80%EB%B6%84.png?raw=true)
 ![All Product2](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%202.png?raw=true)
 
 data.sql에 생성한 10개의 Product가 존재하는 것을 확인할 수 있다.
@@ -28,9 +29,13 @@ data.sql에 생성한 8번째 Product의 정보를 확인할 수 있다.
 
 **## * Update: modify values of product with id = 2**
 
+![Id 2 Product](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/update%20%EC%A0%84%20id%202%20product.png?raw=true)
+
+처음에 Id가 2인 바나나의 가격이 3000임을 알 수 있다.
+
 ![Modify Id 2 Product](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/update%20id%202%20product.png?raw=true)
 
-기존의 Id가 2인 바나나의 가격 2000에서 2500로 변경된 것을 확인할 수 있다.
+기존의 바나나의 가격 3000에서 2500로 변경된 것을 확인할 수 있다.
 
 
 **## * Delete: delete product with id = 1**
