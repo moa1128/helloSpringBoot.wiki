@@ -6,7 +6,7 @@ Welcome to the helloSpringBoot wiki!
 
 
 
-**## * Get full list of products**
+**## * Get full list of products ##**
 
 ![All Product1](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%201.png?raw=true)
 ![All Product middle](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%20%EC%A4%91%EA%B0%84%EB%B6%80%EB%B6%84.png?raw=true)
