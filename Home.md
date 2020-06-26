@@ -70,7 +70,7 @@ Id가 1인 Product 사과가 삭제된 것을 확인할 수 있다.
 Id가 11인 새로운 Product가 생성된 것을 확인할 수 있다.
 
 
-## Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡처해보았다.
+## Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보
 ![URL Mapping 1](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping1.png?raw=true)
 ![URL Mapping 2](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping2.png?raw=true)
 ![URL Mapping 3](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping3.png?raw=true)
