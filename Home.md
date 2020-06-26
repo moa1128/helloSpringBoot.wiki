@@ -2,8 +2,11 @@ Welcome to the helloSpringBoot wiki!
 
 현재 data.sql에
 ![Data.sql](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/data.png?raw=true)
-가 들어가 있다.
+를 추가했다.
 
+
+나의 데이터베이스에 들어간 것을 확인할 수 있다.
+![My Database](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/Database.png?raw=true)
 
 
 **## * Get full list of products ##**
@@ -66,3 +69,9 @@ Id가 1인 Product 사과가 삭제된 것을 확인할 수 있다.
 
 Id가 11인 새로운 Product가 생성된 것을 확인할 수 있다.
 
+
+**## Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡처해보았다.**
+![URL Mapping 1](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping1.png?raw=true)
+![URL Mapping 2](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping2.png?raw=true)
+![URL Mapping 3](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping3.png?raw=true)
+![URL Mapping 4](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping4.png?raw=true)
