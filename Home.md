@@ -1,4 +1,4 @@
-Welcome to the helloSpringBoot wiki!
+Web Framework Homework3!
 
 현재 data.sql에
 ![Data.sql](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/data.png?raw=true)
@@ -9,7 +9,7 @@ Welcome to the helloSpringBoot wiki!
 ![My Database](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/Database.png?raw=true)
 
 
-## * Get full list of products 
+## Get full list of products 
 
 ![All Product1](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%201.png?raw=true)
 ![All Product middle](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/all%20product%20%EC%A4%91%EA%B0%84%EB%B6%80%EB%B6%84.png?raw=true)
@@ -19,7 +19,7 @@ data.sql에 생성한 10개의 Product가 존재하는 것을 확인할 수 있�
 
 
 
-**## * Get details of products with id = 8**
+## Get details of products with id = 8
 
 ![Id = 8 Product](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/id%208%20product.png?raw=true)
 
@@ -27,7 +27,7 @@ data.sql에 생성한 8번째 Product의 상세 정보를 확인할 수 있다.
 
 
 
-**## * Fetch all products of a category (category = food)**
+## Fetch all products of a category (category = food)
 
 ![Category Food Products](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/category%20food%20product.png?raw=true)
 
@@ -35,7 +35,7 @@ data.sql에 생성한 8번째 Product의 상세 정보를 확인할 수 있다.
 
 
 
-**## * Update: modify values of product with id = 2**
+## Update: modify values of product with id = 2
 
 ![Id 2 Product](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/update%20%EC%A0%84%20id%202%20product.png?raw=true)
 
@@ -47,7 +47,7 @@ data.sql에 생성한 8번째 Product의 상세 정보를 확인할 수 있다.
 
 
 
-**## * Delete: delete product with id = 1**
+## Delete: delete product with id = 1
 
 ![Delete Id 1 Product](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/id%201%20product%20delete.png?raw=true)
 
@@ -59,7 +59,7 @@ Id가 1인 Product 사과가 삭제된 것을 확인할 수 있다.
 
 
 
-**## * Create/Add: create new product**
+## Create/Add: create new product
 
 ![Add Product](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/product%20%EC%B6%94%EA%B0%80.png?raw=true)
 
@@ -70,7 +70,7 @@ Id가 1인 Product 사과가 삭제된 것을 확인할 수 있다.
 Id가 11인 새로운 Product가 생성된 것을 확인할 수 있다.
 
 
-**## Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡처해보았다.**
+## Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡처해보았다.
 ![URL Mapping 1](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping1.png?raw=true)
 ![URL Mapping 2](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping2.png?raw=true)
 ![URL Mapping 3](https://github.com/moa1128/helloSpringBoot/blob/master/homework3/src/main/resources/result/URL%20Mapping3.png?raw=true)
